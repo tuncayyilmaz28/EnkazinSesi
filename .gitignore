@@ -1,0 +1,35 @@
+# Local backup folder
+_orijinal_yedek/
+
+# Byte-compiled / optimized / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environments and Secrets
+.env
+.env.*
+*.local
+*.secret
+*.key
+*.pem
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build / Firmware artifacts
+.pio/
+.arduino/
+*.hex
+*.bin
+*.elf
+*.o
+QuakeTech-main/veri/sos.sqlite3*

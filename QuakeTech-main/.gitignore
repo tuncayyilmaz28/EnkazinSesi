@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C / Arduino build artifacts
+*.hex
+*.bin
+*.elf
+*.o
+.arduino/
+
+# Environments and Secrets
+.env
+.env.*
+*.local
+*.secret
+*.key
+*.pem
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local radio inbox and firmware builds
+.pio/
+veri/sos.sqlite3*
